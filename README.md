@@ -146,5 +146,3 @@ Through this project, I practised:
 
 
 **Project Type:** Python | Object-Oriented Programming | Beginner Level
-
-**Author:** Janusha
