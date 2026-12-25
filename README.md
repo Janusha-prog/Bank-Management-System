@@ -95,17 +95,6 @@ The project contains the following methods:
 - Class Methods and Instance Methods
 - Random Number and Character Generation
 
-##  Project Structure
-
-Bank-Management-System/
-│
-├── main.py
-├── data.json
-└── README.md
-
-- `main.py` – Contains the Bank class and all banking operations.
-- `data.json` – Stores customer account information.
-- `README.md` – Project documentation.
 
 ##  How to Run the Project
 
